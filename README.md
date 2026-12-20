@@ -69,7 +69,3 @@ Guárdalos así:
   ```
 
 Sin estos tokens el build falla con `401 Unauthorized` al descargar el SDK.
-
-## Diseño y planes
-
-Ver `docs/superpowers/specs/` y `docs/superpowers/plans/`.
