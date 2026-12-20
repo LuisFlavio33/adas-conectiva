@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ds_action_accept">OK</string>
+    <string name="ds_action_cancel">Cancel</string>
+    <string name="ds_action_confirm">Confirm</string>
+    <string name="ds_action_continue">Continue</string>
+    <string name="ds_action_grant">Grant</string>
+    <string name="ds_action_skip">Skip</string>
+    <string name="ds_action_back_to_map">Back to map</string>
+    <string name="ds_action_retry">Retry</string>
+    <string name="ds_action_restart_app">Restart the app</string>
+    <string name="ds_action_open_system_settings">Open system settings</string>
+    <string name="ds_confirm_irreversible">Are you sure? This action cannot be undone.</string>
+    <string name="ds_language_system">System language</string>
+    <string name="ds_units_metric">Metric (km, km/h)</string>
+    <string name="ds_units_imperial">Imperial (mi, mph)</string>
+    <string name="ds_vehicle_car">Car</string>
+    <string name="ds_vehicle_motorcycle">Motorcycle</string>
+    <string name="ds_vehicle_truck">Truck</string>
+    <string name="ds_vehicle_bicycle">Bicycle</string>
+</resources>

@@ -1,0 +1,32 @@
+# Gradle
+.gradle/
+build/
+*/build/
+local.properties
+
+# IDE
+.idea/
+*.iml
+.kotlin/
+.vscode/
+
+# Android
+*.apk
+*.aab
+*.aar
+*.keystore
+captures/
+output.json
+
+# Keys / secretos
+*.jks
+keystore.properties
+secrets.properties
+google-services.json
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Tests
+*.hprof

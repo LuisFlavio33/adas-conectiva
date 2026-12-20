@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_settings_cd">Configurações</string>
+    <string name="home_search_placeholder">Buscar destino</string>
+    <string name="home_destination_placeholder">Destino</string>
+    <string name="home_search_close_cd">Fechar busca</string>
+    <string name="home_search_clear_cd">Limpar</string>
+    <string name="home_search_hint">Digite para buscar um destino</string>
+    <string name="home_maneuver_recalculating">Recalculando rota…</string>
+    <string name="home_maneuver_in_distance">Em %1$s</string>
+    <string name="home_maneuver_waiting_gps">Aguardando GPS…</string>
+    <string name="home_stop_navigation_cd">Parar navegação</string>
+    <string name="home_start_navigation">Iniciar navegação</string>
+    <string name="home_recenter_cd">Centralizar em mim</string>
+    <string name="home_view_3d_cd">Visão 3D</string>
+    <string name="home_view_2d_cd">Visão 2D</string>
+    <string name="home_view_ar_cd">Visão AR</string>
+    <string name="home_view_map_cd">Visão do mapa</string>
+    <string name="home_rotate_hint">Gire o dispositivo para a horizontal para usar a AR</string>
+    <string name="home_camera_permission_title">Sem permissão de câmera</string>
+    <string name="home_camera_permission_body">O ADAS-GPS precisa de permissão de câmera para mostrar a visão AR.</string>
+    <string name="home_location_permission_title">Sem permissão de localização</string>
+    <string name="home_location_permission_body">Para mostrar o mapa precisamos acessar a sua localização.</string>
+    <string name="home_msg_destination_failed">Não foi possível obter o destino</string>
+    <string name="home_msg_no_location">Localização indisponível</string>
+    <string name="home_msg_route_failed">Não foi possível calcular a rota: %1$s</string>
+    <string name="home_msg_voice_unavailable">Voz indisponível</string>
+    <string name="home_msg_arrived">Você chegou ao seu destino</string>
+    <string name="home_msg_search_error">Erro na busca</string>
+    <string name="home_camera_error_title">Não foi possível abrir a câmera</string>
+    <string name="home_camera_error_none">Nenhuma câmera foi encontrada neste dispositivo. Conecte uma câmera ou verifique as Configurações.</string>
+    <string name="home_camera_error_busy">A câmera está sendo usada por outro aplicativo. Feche-o e tente novamente.</string>
+    <string name="home_camera_error_disabled">A câmera está desativada neste dispositivo.</string>
+    <string name="home_camera_error_restart_needed">Câmera conectada detectada — reinicie o app para usá-la.</string>
+    <string name="home_camera_error_unknown">Erro inesperado ao abrir a câmera.</string>
+    <string name="home_camera_error_choose_camera">Escolher câmera nas Configurações</string>
+</resources>

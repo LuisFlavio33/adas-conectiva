@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_welcome_title">Welcome to ADAS-GPS</string>
+    <string name="onboarding_welcome_choose_language">Choose the app language:</string>
+    <string name="onboarding_permission_needed">Permission required to continue. Tap Grant and accept the dialog.</string>
+    <string name="onboarding_location_fg_title">Location</string>
+    <string name="onboarding_location_fg_description">We need your precise location to guide you along the correct route and keep the map centered on you.</string>
+    <string name="onboarding_location_bg_title">Background location</string>
+    <string name="onboarding_location_bg_description">So tracking keeps working even if you send the app to the background. It is only used while a route is active.</string>
+    <string name="onboarding_camera_title">Camera</string>
+    <string name="onboarding_camera_description">The camera is used to show the AR view over reality. It is optional: you can skip it and use only the map.</string>
+    <string name="onboarding_notifications_title">Notifications</string>
+    <string name="onboarding_notifications_description">Notifications let us show active guidance while the app is minimized.</string>
+    <string name="onboarding_units_title">Units</string>
+    <string name="onboarding_units_prompt">Choose distance and speed units:</string>
+    <string name="onboarding_vehicle_title">Vehicle profile</string>
+    <string name="onboarding_vehicle_prompt">What type of vehicle do you drive?</string>
+    <string name="onboarding_ready_title">All set!</string>
+    <string name="onboarding_ready_action">Enter</string>
+    <string name="onboarding_ready_body">Initial setup is complete. Tap Enter to start.</string>
+</resources>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_welcome_title">Bienvenido a ADAS-GPS</string>
+    <string name="onboarding_welcome_choose_language">Elige el idioma de la app:</string>
+    <string name="onboarding_permission_needed">Permiso necesario para continuar. Pulsa Conceder y acepta el diálogo.</string>
+    <string name="onboarding_location_fg_title">Ubicación</string>
+    <string name="onboarding_location_fg_description">Necesitamos tu ubicación con precisión para guiarte por la ruta correcta y mostrarte el mapa centrado en ti.</string>
+    <string name="onboarding_location_bg_title">Ubicación en segundo plano</string>
+    <string name="onboarding_location_bg_description">Para que el seguimiento siga funcionando aunque pongas la app en segundo plano. Solo se usa mientras hay una ruta activa.</string>
+    <string name="onboarding_camera_title">Cámara</string>
+    <string name="onboarding_camera_description">La cámara se usa para mostrar la vista AR sobre la realidad. Es opcional: puedes saltarla y usar solo el mapa.</string>
+    <string name="onboarding_notifications_title">Notificaciones</string>
+    <string name="onboarding_notifications_description">Las notificaciones permiten mostrar la guía activa cuando la app está minimizada.</string>
+    <string name="onboarding_units_title">Unidades</string>
+    <string name="onboarding_units_prompt">Elige las unidades de distancia y velocidad:</string>
+    <string name="onboarding_vehicle_title">Perfil de vehículo</string>
+    <string name="onboarding_vehicle_prompt">¿Qué tipo de vehículo conduces?</string>
+    <string name="onboarding_ready_title">¡Todo listo!</string>
+    <string name="onboarding_ready_action">Entrar</string>
+    <string name="onboarding_ready_body">La configuración inicial está completa. Pulsa Entrar para empezar.</string>
+</resources>

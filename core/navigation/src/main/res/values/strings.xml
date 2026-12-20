@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="nav_notification_title">ADAS-GPS — Navegando</string>
+    <string name="nav_notification_body">Navegación activa</string>
+    <string name="nav_channel_name">Navegación activa</string>
+    <string name="nav_channel_description">Notificación persistente mientras la navegación está en curso</string>
+</resources>

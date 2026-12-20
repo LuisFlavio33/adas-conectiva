@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_title">Configurações</string>
+    <string name="settings_back_cd">Voltar</string>
+    <string name="settings_loading">Carregando…</string>
+    <string name="settings_section_preferences">Preferências</string>
+    <string name="settings_row_language">Idioma</string>
+    <string name="settings_row_units">Unidades</string>
+    <string name="settings_row_vehicle">Veículo</string>
+    <string name="settings_row_camera">Câmera AR</string>
+    <string name="settings_section_about">Sobre</string>
+    <string name="settings_about_version">Versão</string>
+    <string name="settings_about_build">Build</string>
+    <string name="settings_about_package">Pacote</string>
+    <string name="settings_section_dev">Desenvolvimento</string>
+    <string name="settings_reset_onboarding">Redefinir onboarding</string>
+    <string name="settings_reset_onboarding_description">Você verá o assistente novamente ao reiniciar o app.</string>
+    <string name="settings_dialog_language_title">Idioma</string>
+    <string name="settings_dialog_units_title">Unidades</string>
+    <string name="settings_dialog_vehicle_title">Veículo</string>
+    <string name="settings_dialog_camera_title">Câmera para a visão AR</string>
+    <string name="settings_camera_auto">Automática (externa USB, depois traseira)</string>
+    <string name="settings_camera_facing_back">Traseira</string>
+    <string name="settings_camera_facing_front">Frontal</string>
+    <string name="settings_camera_facing_external">Externa (USB)</string>
+    <string name="settings_camera_facing_unknown">Desconhecida</string>
+    <string name="settings_camera_label">%1$s · id %2$s</string>
+    <string name="settings_camera_unavailable">Câmera id %1$s (indisponível)</string>
+    <string name="settings_camera_by_id">Câmera id %1$s</string>
+    <string name="settings_camera_loading">Procurando câmeras…</string>
+    <string name="settings_camera_none_found">Nenhuma câmera foi encontrada neste dispositivo.</string>
+    <string name="settings_camera_restart_needed">Câmera conectada detectada — reinicie o app para usá-la.</string>
+</resources>

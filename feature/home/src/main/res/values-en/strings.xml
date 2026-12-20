@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_settings_cd">Settings</string>
+    <string name="home_search_placeholder">Search destination</string>
+    <string name="home_destination_placeholder">Destination</string>
+    <string name="home_search_close_cd">Close search</string>
+    <string name="home_search_clear_cd">Clear</string>
+    <string name="home_search_hint">Type to search for a destination</string>
+    <string name="home_maneuver_recalculating">Recalculating route…</string>
+    <string name="home_maneuver_in_distance">In %1$s</string>
+    <string name="home_maneuver_waiting_gps">Waiting for GPS…</string>
+    <string name="home_stop_navigation_cd">Stop navigation</string>
+    <string name="home_start_navigation">Start navigation</string>
+    <string name="home_recenter_cd">Center on me</string>
+    <string name="home_view_3d_cd">3D view</string>
+    <string name="home_view_2d_cd">2D view</string>
+    <string name="home_view_ar_cd">AR view</string>
+    <string name="home_view_map_cd">Map view</string>
+    <string name="home_rotate_hint">Rotate the device to landscape to use AR</string>
+    <string name="home_camera_permission_title">No camera permission</string>
+    <string name="home_camera_permission_body">ADAS-GPS needs camera permission to show the AR view.</string>
+    <string name="home_location_permission_title">No location permission</string>
+    <string name="home_location_permission_body">To show you the map we need access to your location.</string>
+    <string name="home_msg_destination_failed">Could not get the destination</string>
+    <string name="home_msg_no_location">No location available</string>
+    <string name="home_msg_route_failed">Could not calculate the route: %1$s</string>
+    <string name="home_msg_voice_unavailable">Voice unavailable</string>
+    <string name="home_msg_arrived">You have arrived at your destination</string>
+    <string name="home_msg_search_error">Search error</string>
+    <string name="home_camera_error_title">Could not open the camera</string>
+    <string name="home_camera_error_none">No camera was found on this device. Connect a camera or check Settings.</string>
+    <string name="home_camera_error_busy">The camera is in use by another app. Close it and try again.</string>
+    <string name="home_camera_error_disabled">The camera is disabled on this device.</string>
+    <string name="home_camera_error_restart_needed">Connected camera detected — restart the app to use it.</string>
+    <string name="home_camera_error_unknown">Unexpected error while opening the camera.</string>
+    <string name="home_camera_error_choose_camera">Choose camera in Settings</string>
+</resources>

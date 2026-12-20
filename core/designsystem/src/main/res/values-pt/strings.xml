@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ds_action_accept">Aceitar</string>
+    <string name="ds_action_cancel">Cancelar</string>
+    <string name="ds_action_confirm">Confirmar</string>
+    <string name="ds_action_continue">Continuar</string>
+    <string name="ds_action_grant">Conceder</string>
+    <string name="ds_action_skip">Pular</string>
+    <string name="ds_action_back_to_map">Voltar ao mapa</string>
+    <string name="ds_action_retry">Tentar novamente</string>
+    <string name="ds_action_restart_app">Reiniciar o app</string>
+    <string name="ds_action_open_system_settings">Abrir Configurações do sistema</string>
+    <string name="ds_confirm_irreversible">Tem certeza? Esta ação não pode ser desfeita.</string>
+    <string name="ds_language_system">Idioma do sistema</string>
+    <string name="ds_units_metric">Métricas (km, km/h)</string>
+    <string name="ds_units_imperial">Imperiais (mi, mph)</string>
+    <string name="ds_vehicle_car">Carro</string>
+    <string name="ds_vehicle_motorcycle">Moto</string>
+    <string name="ds_vehicle_truck">Caminhão</string>
+    <string name="ds_vehicle_bicycle">Bicicleta</string>
+</resources>
