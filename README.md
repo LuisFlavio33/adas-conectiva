@@ -1,71 +1,84 @@
-# ADAS-GPS
+# Adas Conectiva
 
-Android-native AR GPS navigation app for fleet/internal use. Built with Jetpack Compose, Hilt, and Mapbox SDKs.
+Native Android GPS navigation with an AR camera view, built for in-car use on phones and Android head units. Kotlin, Jetpack Compose, Hilt, Mapbox Navigation and CameraX.
 
-## Status
+*Português abaixo.*
 
-Oleada 3 — Mapa Mapbox como HomeScreen, ubicación del usuario en tiempo real, perspectivas 2D/3D, ajustes y onboarding.
+## Features
 
-## Requisitos
+- Mapbox map as the home screen, live user location, 2D/3D perspective
+- Destination search, route preview and turn-by-turn navigation with voice guidance
+- AR view: live camera feed with maneuver banner, speed and ETA on top
+- Camera selection in Settings: automatic (external USB camera first, then rear), or a specific camera; prompts to restart the app when a camera is plugged in after startup
+- Landscape-first HUD layout tested down to 1024×600 head-unit screens (~683×400 dp)
+- App language Portuguese, Spanish or English, independent of the system language
+- Screen kept on while navigating or in AR
+
+## Requirements
 
 - JDK 17
-- Android SDK con API 36 (compileSdk) y API 26 (minSdk)
-- Gradle wrapper incluido (8.11.1)
+- Android SDK with API 36 (compileSdk) and API 26 (minSdk)
+- Gradle wrapper included
 
-## Estructura
+## Structure
 
 ```
-app/                       Application + MainActivity + NavHost
-build-logic/               Convention plugins (kotlin/android/compose/hilt)
+app/                Application, MainActivity, navigation host
+build-logic/        Convention plugins (kotlin/android/compose/hilt)
+domain/             Pure Kotlin: models, repository interfaces, use cases
 core/
-  common/                  DispatchersProvider, utilidades comunes
-  designsystem/            Tema Material3
-domain/                    Kotlin puro: modelos, repos (interfaces), usecases
+  ar/               CameraX preview and camera catalog
+  common/           Dispatchers, app locales, app restart
+  datastore/        User preferences (DataStore)
+  designsystem/     Material 3 theme and shared components
+  location/         Location provider
+  mapbox/           Mapbox setup
+  navigation/       Navigation engine and foreground service
+  permissions/      Permission helpers
+  search/           Place search
+  tts/              Voice guidance
+  testing/          Fakes for tests
 feature/
-  home/                    HomeScreen placeholder
+  home/             Map, AR view and HUD
+  onboarding/       First-run flow
+  settings/         Settings screen
 ```
 
-## Build y ejecución
+## Build and run
 
 ```bash
-# Compilar APK de desarrollo
-./gradlew :app:assembleDevDebug
-
-# Instalar en dispositivo/emulador conectado
-./gradlew :app:installDevDebug
-
-# Tests unitarios de todos los módulos
-./gradlew test
-
-# Tests instrumentados (requiere device/emulador)
-./gradlew connectedDevDebugAndroidTest
+./gradlew :app:assembleDevDebug          # build the dev APK
+./gradlew :app:installDevDebug           # install on a connected device
+./gradlew test                           # unit tests for all modules
+./gradlew connectedDevDebugAndroidTest   # instrumented tests (device needed)
 ```
 
-## Build variants
+Build flavors: `dev` (local mock server), `staging`, `prod`, each with `debug` / `release`.
 
-- `dev` → mock server local
-- `staging` → backend staging
-- `prod` → backend producción
+## Mapbox setup (required)
 
-Combinadas con `debug` / `release`.
+Each developer needs two Mapbox tokens of their own from https://account.mapbox.com/access-tokens/:
 
-## Configuración de Mapbox (requerida)
+1. **Secret download token** with the `DOWNLOADS:READ` scope (starts with `sk.`), in `~/.gradle/gradle.properties`:
+   ```
+   MAPBOX_DOWNLOADS_TOKEN=sk.your_token_here
+   ```
+2. **Public access token** (starts with `pk.`), in `local.properties` at the project root (ignored by git):
+   ```
+   sdk.dir=/path/to/Android/Sdk
+   MAPBOX_ACCESS_TOKEN=pk.your_token_here
+   ```
 
-El proyecto usa Mapbox Maps SDK. Cada desarrollador necesita dos tokens propios:
+Without these tokens the build fails with `401 Unauthorized` while downloading the SDK.
 
-1. **Secret download token** (scope `DOWNLOADS:READ`): obtén uno en https://account.mapbox.com/access-tokens/ → "Create a token" → marca `DOWNLOADS:READ`. Empieza por `sk.*`.
-2. **Public access token**: el token público por defecto del dashboard. Empieza por `pk.*`.
+---
 
-Guárdalos así:
+## Português
 
-- `~/.gradle/gradle.properties` (crear si no existe):
-  ```
-  MAPBOX_DOWNLOADS_TOKEN=sk.tu_token_aqui
-  ```
-- `local.properties` (en raíz del proyecto, ignorado por git):
-  ```
-  sdk.dir=/path/to/Android/Sdk
-  MAPBOX_ACCESS_TOKEN=pk.tu_token_aqui
-  ```
+Navegação GPS nativa para Android com visão AR pela câmera, feita para uso no carro, em celular ou multimídia Android. Kotlin, Jetpack Compose, Hilt, Mapbox Navigation e CameraX.
 
-Sin estos tokens el build falla con `401 Unauthorized` al descargar el SDK.
+**Recursos:** mapa Mapbox na tela inicial com localização em tempo real e perspectiva 2D/3D; busca de destino, prévia da rota e navegação curva a curva com voz; visão AR com a imagem da câmera e, por cima, a manobra, a velocidade e a chegada; escolha da câmera em Configurações (automática: câmera USB externa primeiro, depois a traseira); layout em paisagem testado até telas de multimídia 1024×600; idioma do app em português, espanhol ou inglês; tela ligada durante a navegação e no AR.
+
+**Compilar:** JDK 17 e Android SDK (API 36). Use `./gradlew :app:assembleDevDebug` e, para os testes, `./gradlew test`.
+
+**Mapbox:** são necessários dois tokens próprios. O de download (`sk.`, com `DOWNLOADS:READ`) vai em `~/.gradle/gradle.properties` como `MAPBOX_DOWNLOADS_TOKEN`. O público (`pk.`) vai em `local.properties` como `MAPBOX_ACCESS_TOKEN`. Sem eles o build falha com `401 Unauthorized`.
